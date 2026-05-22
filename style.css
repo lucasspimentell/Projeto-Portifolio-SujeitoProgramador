@@ -1,0 +1,254 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    font-family: "Roboto", sans-serif;
+}
+/*----------- HEADER ---------------*/
+html{
+    scroll-behavior: smooth;
+}
+header{
+    z-index: 9;
+     position: sticky;
+     top: 0;
+}
+#nav{
+    background-color: #181818;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+   
+}
+
+#nav-list{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 25px;
+}
+
+#nav-list li a{
+    text-decoration: none;
+    color: #ddd;
+    padding: 10px;
+}
+
+#nav-list li a:hover{
+    color: #fff;
+}
+
+
+
+/* ------------ MAIN / BANNER ------------ */
+
+#banner{
+    width: 100%;
+    height: calc(100vh - 80px);
+    background-color: #111;
+    background-image: url("images/programador.png");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 10%;
+}
+
+#banner h1{
+    color: #fff;
+    font-size: 54px;
+}
+
+#banner p{
+    color: rgb(6, 115, 241);
+    font-size: 24px;
+    font-style: italic;
+    margin: 10px 0px 35px 0px;
+}
+
+#call-to-action{
+    cursor: pointer;
+    background-color: #fff;
+    border: 0;
+    border-radius: 3px;
+    font-size: 15px;
+    padding: 14px;
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+
+#call-to-action:hover{
+    
+    transform: scale(1.1);
+}
+
+/* ------------- ABOUT - (SOBRE)----------- */
+
+#about{
+    width: 100%;
+    background-color: #fff;
+    padding: 80px 10% 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#about article{
+    max-width: 50%;
+    padding-right: 40px;
+}
+
+#about img{
+    max-width: 450px;
+    border-radius: 5px;
+}
+
+#about h2{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* ----------- Projetos ------------- */
+
+#projetos{
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 80px 0px;
+}
+
+#projetos h2{
+    font-size: 32px;
+    margin: 10px 0px;
+}
+
+#projetos p {
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+#projetos-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+
+}
+
+#projetos-list img{
+    width: 22%;
+    margin:  0px 0.5%;
+    opacity: 0.9;
+    transition: 0.5s;
+   
+}
+
+#projetos-list img:hover{
+    opacity: 1;
+}
+
+#action{
+    background-color: #181818;
+    padding: 12px 28px;
+    border-radius: 5px;
+    border: 0;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.5s;
+    margin-top: 20px;
+    
+}
+
+#action:hover{
+    transform: scale(1.1);
+}
+
+/* --------- Footer ---------------- */
+
+footer{
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 150px;
+    background-color: #181818;
+}
+
+footer h3 a{
+    text-decoration: none;
+    color: #fff;
+}
+
+footer p{
+    color: #fff;
+    margin-left: 8px;
+    max-width: ;
+}
+
+/* --------- RESPONSIVIDADE ------------- */
+
+@media (max-width:1050px) {
+    /* ----------------- header --------------- */
+    #banner h1{
+        font-size: 30px;
+    }
+
+    #banner p{
+        font-size: 15px;
+    }
+
+    #banner{
+        background-size: cover;
+    }
+
+    /* ------------ Sobre ---------------- */
+    #about{
+        flex-direction: column;
+        padding: 80px 0 80px 0;
+    }
+
+    #about article{
+    max-width: 80%;
+    margin-bottom: 20px;
+        
+}
+
+#about img{
+   
+    border-radius: 5px;
+    width: 80%;
+}
+
+#about h2{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* ----------------- Projetos / Rodapé ------------ */
+#projetos img{
+    width: 30%;
+    
+}
+
+#projetos #projetos-list{
+    
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+}
+
+footer p{
+    margin: 0;
+    margin-top: 10px;
+    font-size: 13px;
+
+}
+}
